@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Подготовка к IELTS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">IELTS<span>Prep</span></div>
+    <nav class="nav">
+      <a href="#structure">Структура</a>
+      <a href="#grammar">Грамматика</a>
+      <a href="#reading">Reading</a>
+      <a href="#timer">Таймер</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Готовимся к IELTS <span class="accent">эффективно</span></h1>
+    <p>Разбор структуры экзамена, полезные грамматические конструкции, практика по чтению и таймер для тренировки тайминга — всё на одной странице.</p>
+    <div class="hero-badges">
+      <span class="badge">Listening</span>
+      <span class="badge">Reading</span>
+      <span class="badge">Writing</span>
+      <span class="badge">Speaking</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 1. СТРУКТУРА ЭКЗАМЕНА ===================== -->
+<section id="structure" class="section">
+  <div class="container">
+    <h2 class="section-title">Структура экзамена</h2>
+    <p class="section-subtitle">IELTS состоит из четырёх частей. Listening, Reading и Writing сдаются подряд без перерыва, Speaking может проходить в другой день.</p>
+
+    <div class="cards-grid">
+
+      <article class="card">
+        <div class="card-icon">🎧</div>
+        <h3>Listening</h3>
+        <p class="card-meta">30 минут + 10 минут на перенос ответов &middot; 40 вопросов &middot; 4 части</p>
+        <ul>
+          <li>Запись звучит <strong>только один раз</strong></li>
+          <li>Часть 1–2: бытовые ситуации (диалог, монолог)</li>
+          <li>Часть 3–4: учебные/академические темы</li>
+          <li>Сложность растёт от части к части</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📖</div>
+        <h3>Reading</h3>
+        <p class="card-meta">60 минут &middot; 40 вопросов &middot; 3 текста</p>
+        <ul>
+          <li>Тексты становятся сложнее к третьему</li>
+          <li>Типы заданий: True/False/Not Given, Matching Headings, Multiple Choice и др.</li>
+          <li>Дополнительное время на перенос ответов <strong>не даётся</strong></li>
+          <li>Academic и General Training отличаются текстами</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">✍️</div>
+        <h3>Writing</h3>
+        <p class="card-meta">60 минут &middot; 2 задания</p>
+        <ul>
+          <li><strong>Task 1</strong> (20 мин, ≥150 слов): описание графика/диаграммы (Academic) или письмо (General)</li>
+          <li><strong>Task 2</strong> (40 мин, ≥250 слов): эссе-рассуждение</li>
+          <li>Task 2 весит вдвое больше при оценке</li>
+          <li>Важны структура, связность и разнообразие грамматики</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🗣️</div>
+        <h3>Speaking</h3>
+        <p class="card-meta">11–14 минут &middot; 3 части &middot; собеседование с экзаменатором</p>
+        <ul>
+          <li><strong>Part 1</strong> (4–5 мин): вопросы о себе, привычках, интересах</li>
+          <li><strong>Part 2</strong> (3–4 мин): монолог по карточке (1 мин на подготовку, 2 мин говорить)</li>
+          <li><strong>Part 3</strong> (4–5 мин): обсуждение темы Part 2 более абстрактно</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2. ГРАММАТИКА ===================== -->
+<section id="grammar" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Полезные грамматические конструкции</h2>
+    <p class="section-subtitle">Используйте эти конструкции в Writing и Speaking, чтобы показать разнообразие грамматики (Grammatical Range and Accuracy).</p>
+
+    <div class="accordion" id="grammarAccordion">
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>I wish / If only <em>— сожаление</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p><strong>I wish + Past Simple</strong> — сожаление о настоящем.</p>
+          <p class="example">Example: <em>“I wish I had more free time to prepare for the exam.”</em></p>
+          <p><strong>I wish + Past Perfect</strong> — сожаление о прошлом.</p>
+          <p class="example">Example: <em>“I wish I had started studying English earlier.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>Second &amp; Third Conditional <em>— гипотезы</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p><strong>If + Past Simple, would + verb</strong> — нереальная ситуация в настоящем/будущем.</p>
+          <p class="example">Example: <em>“If I had more time, I would travel around the world.”</em></p>
+          <p><strong>If + Past Perfect, would have + V3</strong> — нереальная ситуация в прошлом.</p>
+          <p class="example">Example: <em>“If I had known about the traffic, I would have left earlier.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>Not only… but also <em>— усиление</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Используется для акцента на двух связанных фактах. После <strong>Not only</strong> в начале предложения — инверсия.</p>
+          <p class="example">Example: <em>“Not only did she pass the exam, but she also achieved a high score.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>So… that / Such… that <em>— следствие</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p><strong>so + прилагательное/наречие + that</strong>; <strong>such + (a/an) + прилагательное + существительное + that</strong>.</p>
+          <p class="example">Example: <em>“The exam was so difficult that many candidates failed.”</em></p>
+          <p class="example">Example: <em>“It was such a difficult exam that many candidates failed.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>Despite / In spite of <em>— уступка</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>После <strong>despite / in spite of</strong> ставится существительное или герундий (не предложение с подлежащим и сказуемым).</p>
+          <p class="example">Example: <em>“Despite the heavy rain, we decided to go for a walk.”</em></p>
+          <p class="example">Example: <em>“In spite of studying hard, she felt nervous before the exam.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>Inversion: Had I known… <em>— формальный стиль</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Инверсия вместо <strong>If</strong> звучит более формально и уместна в Writing Task 2.</p>
+          <p class="example">Example: <em>“Had I known about the change in schedule, I would have prepared differently.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>It is said / believed that… <em>— обезличенное мнение</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Полезно, когда нужно представить общее мнение без указания источника — типично для эссе.</p>
+          <p class="example">Example: <em>“It is widely believed that reading habits are declining among young people.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>The more…, the more… <em>— пропорциональная зависимость</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Показывает, что одна величина растёт вместе с другой.</p>
+          <p class="example">Example: <em>“The more you practise speaking, the more confident you become.”</em></p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header">
+          <span>Provided that / As long as <em>— условие</em></span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Синонимы <strong>if</strong>, подчёркивающие обязательное условие.</p>
+          <p class="example">Example: <em>“You can achieve a high band score, provided that you practise regularly.”</em></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 3. ПРАКТИКА READING ===================== -->
+<section id="reading" class="section">
+  <div class="container">
+    <h2 class="section-title">Практика: Reading</h2>
+    <p class="section-subtitle">Прочитайте текст и ответьте на вопросы. Затем сверьтесь с ответами.</p>
+
+    <div class="reading-card">
+      <h3 class="passage-title">The History of Tea</h3>
+      <p class="passage">
+        Tea is one of the most widely consumed beverages in the world, second only to water. According to legend, tea was discovered in China around 2737 BCE when leaves from a wild tea tree blew into a pot of boiling water being prepared for the Chinese emperor Shen Nung. Intrigued by the aroma, the emperor decided to try the infusion, and tea drinking was born. For centuries, tea remained largely confined to China, where it was valued not only as a drink but also as a form of medicine.
+      </p>
+      <p class="passage">
+        It was not until the 17th century that tea was introduced to Europe by Dutch and Portuguese traders. The beverage quickly became fashionable among the European upper classes, and by the 18th century, Britain had developed a particularly strong tea culture. To meet growing demand, the British East India Company began large-scale tea cultivation in India, which eventually became one of the world's leading tea producers. Today, tea is grown in more than 30 countries and enjoyed in countless varieties across almost every culture on Earth.
+      </p>
+
+      <form id="readingForm" class="quiz">
+        <div class="quiz-question">
+          <p><strong>1.</strong> Tea was discovered by the Chinese emperor Shen Nung himself intentionally.</p>
+          <div class="quiz-options">
+            <label><input type="radio" name="q1" value="true"> True</label>
+            <label><input type="radio" name="q1" value="false"> False</label>
+            <label><input type="radio" name="q1" value="ng"> Not Given</label>
+          </div>
+          <p class="quiz-answer" data-correct="false">Ответ: <strong>False</strong> — листья случайно попали в котёл (сам эксперимент не был намеренным).</p>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>2.</strong> For a long time, tea was used in China only as a drink, not as medicine.</p>
+          <div class="quiz-options">
+            <label><input type="radio" name="q2" value="true"> True</label>
+            <label><input type="radio" name="q2" value="false"> False</label>
+            <label><input type="radio" name="q2" value="ng"> Not Given</label>
+          </div>
+          <p class="quiz-answer" data-correct="false">Ответ: <strong>False</strong> — текст говорит, что чай ценился и как напиток, и как лекарство.</p>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>3.</strong> Tea drinking spread to Japan before it reached Europe.</p>
+          <div class="quiz-options">
+            <label><input type="radio" name="q3" value="true"> True</label>
+            <label><input type="radio" name="q3" value="false"> False</label>
+            <label><input type="radio" name="q3" value="ng"> Not Given</label>
+          </div>
+          <p class="quiz-answer" data-correct="ng">Ответ: <strong>Not Given</strong> — про Японию в тексте ничего не сказано.</p>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>4.</strong> Who introduced tea to Europe?</p>
+          <div class="quiz-options quiz-options-column">
+            <label><input type="radio" name="q4" value="a"> A) British and French traders</label>
+            <label><input type="radio" name="q4" value="b"> B) Dutch and Portuguese traders</label>
+            <label><input type="radio" name="q4" value="c"> C) Indian merchants</label>
+          </div>
+          <p class="quiz-answer" data-correct="b">Ответ: <strong>B) Dutch and Portuguese traders</strong>.</p>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>5.</strong> Why did the British East India Company start growing tea in India?</p>
+          <div class="quiz-options quiz-options-column">
+            <label><input type="radio" name="q5" value="a"> A) To reduce the price of tea</label>
+            <label><input type="radio" name="q5" value="b"> B) Because China stopped exporting tea</label>
+            <label><input type="radio" name="q5" value="c"> C) To meet growing demand for tea</label>
+          </div>
+          <p class="quiz-answer" data-correct="c">Ответ: <strong>C) To meet growing demand for tea</strong>.</p>
+        </div>
+
+        <div class="quiz-actions">
+          <button type="button" id="checkAnswers" class="btn btn-primary">Проверить ответы</button>
+          <button type="button" id="showAnswers" class="btn btn-secondary">Показать ответы</button>
+          <button type="reset" id="resetQuiz" class="btn btn-ghost">Сбросить</button>
+          <span id="quizScore" class="quiz-score"></span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4. ТАЙМЕР ===================== -->
+<section id="timer" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Таймер для тренировки тайминга</h2>
+    <p class="section-subtitle">Тренируйтесь укладываться в реальные лимиты времени экзамена.</p>
+
+    <div class="timer-card">
+      <div class="timer-presets">
+        <button class="preset-btn" data-minutes="30">Listening — 30 мин</button>
+        <button class="preset-btn" data-minutes="60">Reading — 60 мин</button>
+        <button class="preset-btn" data-minutes="60">Writing — 60 мин</button>
+        <button class="preset-btn" data-minutes="14">Speaking — 14 мин</button>
+      </div>
+
+      <div class="timer-custom">
+        <label for="customMinutes">Своё время (мин):</label>
+        <input type="number" id="customMinutes" min="1" max="180" value="20">
+        <button id="setCustom" class="btn btn-secondary">Установить</button>
+      </div>
+
+      <div class="timer-display-wrap">
+        <svg class="timer-ring" viewBox="0 0 200 200">
+          <circle class="timer-ring-bg" cx="100" cy="100" r="90"></circle>
+          <circle id="timerRingProgress" class="timer-ring-progress" cx="100" cy="100" r="90"></circle>
+        </svg>
+        <div id="timerDisplay" class="timer-display">20:00</div>
+      </div>
+
+      <div class="timer-controls">
+        <button id="startBtn" class="btn btn-primary">Старт</button>
+        <button id="pauseBtn" class="btn btn-secondary" disabled>Пауза</button>
+        <button id="resetBtn" class="btn btn-ghost">Сброс</button>
+      </div>
+      <p id="timerStatus" class="timer-status"></p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Сделано для тех, кто готовится к IELTS. Удачи на экзамене! 🍀</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
